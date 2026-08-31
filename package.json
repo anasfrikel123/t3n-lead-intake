@@ -1,0 +1,17 @@
+{
+  "name": "t3n-lead-intake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise lead-intake agent for hotels and clinics on Terminal 3 (T3N). PII stays in TEE maps; operators only see redacted status.",
+  "type": "module",
+  "scripts": {
+    "whoami": "tsx quickstart.ts",
+    "card": "tsx register-agent.ts"
+  },
+  "keywords": ["t3n", "terminal3", "tee", "lead-intake"],
+  "license": "MIT",
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.5.0",
+    "tsx": "^4.23.13"
+  }
+}

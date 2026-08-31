@@ -1,0 +1,23 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "WEB100 Lead Intake",
+  "description": "Enterprise lead-intake agent for hotels and clinics. Operators log a redacted inquiry id and status. Raw contact details stay in T3N TEE maps, not in the agent process. Built for Superteam T3N ADK challenge. Easy handover: one DID, one hosted card, one Node script.",
+  "services": [
+    {
+      "name": "A2A",
+      "endpoint": "https://cn-api.sg.testnet.t3n.terminal3.io/api/agent-card/did:t3n:5974083705dc5986c2b94926b6f3857c36c2d755",
+      "version": "0.3.0"
+    },
+    {
+      "name": "DID",
+      "endpoint": "did:t3n:5974083705dc5986c2b94926b6f3857c36c2d755",
+      "version": "v1"
+    }
+  ],
+  "x402Support": false,
+  "active": true,
+  "registrations": [],
+  "supportedTrust": [
+    "tee-attestation"
+  ]
+}
