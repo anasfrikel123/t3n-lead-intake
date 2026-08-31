@@ -6,7 +6,7 @@
 
 ## Links
 
-- Public GitHub repo: (this repo)
+- Public GitHub repo: https://github.com/anasfrikel123/t3n-lead-intake
 - DID: `did:t3n:5974083705dc5986c2b94926b6f3857c36c2d755`
 - Hosted agent card: https://cn-api.sg.testnet.t3n.terminal3.io/api/agent-card/did:t3n:5974083705dc5986c2b94926b6f3857c36c2d755
 
